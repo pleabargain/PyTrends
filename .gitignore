@@ -144,3 +144,56 @@ PyTrends/output/images/hund_56__2022_11_18_16_56_google_trend_plot.png
 PyTrends/output/images/hund_57__2022_11_18_17_57_google_trend_plot.png
 PyTrends/output/images/perro_55__2022_11_18_16_55_google_trend_plot.png
 PyTrends/output/images/perro_56__2022_11_18_17_56_google_trend_plot.png
+
+# ---- Secrets and credentials (never commit) ----
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.envrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.ppk
+id_rsa*
+id_ed25519*
+credentials.json
+client_secret*.json
+service-account*.json
+serviceaccount*.json
+*-credentials.json
+secrets.*
+*.secret
+.netrc
+.aws/
+
+# ---- OS and editor files ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ---- Logs and temporary files ----
+*.tmp
+*.bak
+
+# ---- Python: virtual environments and installed libraries (install from requirements instead) ----
+.venv/
+venv*/
+*-env/
+site-packages/
+
+# ---- Python: test, coverage and tool caches ----
+.ruff_cache/
+
+# ---- Python: notebooks and local databases ----
+.ipynb_checkpoints/
+*.sqlite3
+*.sqlite
